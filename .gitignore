@@ -110,3 +110,25 @@ temp/
 
 # Manus version file (auto-generated, not part of source)
 client/public/__manus__/version.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Large ML model files (download during setup)
+models/llama-3.2-1b-instruct-q4_k_m.gguf
+models/*.gguf
+
+# Knowledge base files (generated during setup)
+data/security_reports.index
+data/processed_reports.json
+hackerone_reports.csv
