@@ -13,7 +13,7 @@ if ! command -v python3 &> /dev/null; then
 fi
 
 echo "[1/5] Installing Python dependencies..."
-pip3 install fastapi uvicorn sentence-transformers faiss-cpu llama-cpp-python pydantic
+pip3 install fastapi uvicorn sentence-transformers faiss-cpu llama-cpp-python pydantic apscheduler pytz
 
 echo "[2/5] Creating models directory..."
 mkdir -p models
